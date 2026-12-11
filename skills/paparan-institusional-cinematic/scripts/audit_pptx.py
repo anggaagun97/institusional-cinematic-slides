@@ -31,6 +31,7 @@ def relationships(z, part):
 
 def inventory(file):
     with zipfile.ZipFile(file) as z:
+        media_hashes = {}
         root = ET.fromstring(z.read('ppt/presentation.xml'))
         rels = relationships(z, 'ppt/presentation.xml')
         slides = []
@@ -54,9 +55,14 @@ def inventory(file):
                     images.append({'external_or_unresolved': True})
                     continue
                 image_part = resolve(part, rel.get('Target'))
+                if image_part not in media_hashes:
+                    media_hashes[image_part] = hashlib.sha256(z.read(image_part)).hexdigest()
                 xfrm = pic.find('p:spPr/a:xfrm', NS)
                 transform = [] if xfrm is None else [(e.tag.rsplit('}', 1)[-1], dict(e.attrib)) for e in xfrm.iter()]
-                images.append({'sha256': hashlib.sha256(z.read(image_part)).hexdigest(), 'transform': transform})
+                src_rect = pic.find('p:blipFill/a:srcRect', NS)
+                crop = {side: int(src_rect.get(side, '0')) if src_rect is not None else 0
+                        for side in ('l', 't', 'r', 'b')}
+                images.append({'sha256': media_hashes[image_part], 'transform': transform, 'crop': crop})
             text_shapes = tree.findall('.//p:sp[p:txBody]', NS)
             slides.append({
                 'slide': i, 'part': part, 'native_text_shapes': len(text_shapes),
@@ -67,7 +73,7 @@ def inventory(file):
                 'images': images,
             })
         return {'path': str(Path(file).resolve()), 'slide_count': len(slides), 'slides': slides,
-                'limits': 'Explicit slide formatting only; inherited/theme fonts and visual/native application rendering require separate inspection.'}
+                'limits': 'Explicit slide formatting and picture bytes, own transform, and source crop only. Inherited/theme fonts, picture effects, parent group transforms, masters, other slide content, and native application rendering require separate inspection.'}
 
 
 def parse_slides(value):
@@ -107,8 +113,16 @@ def main():
         for n in indices:
             if n > min(before['slide_count'], report['slide_count']):
                 ap.error(f'Slide {n} does not exist in both decks.')
-            same = before['slides'][n-1]['images'] == report['slides'][n-1]['images']
-            comparisons.append({'slide': n, 'image_bytes_and_placement_same': same})
+            previous_images = before['slides'][n-1]['images']
+            current_images = report['slides'][n-1]['images']
+            bytes_and_placement_same = (
+                [{k: v for k, v in image.items() if k != 'crop'} for image in previous_images] ==
+                [{k: v for k, v in image.items() if k != 'crop'} for image in current_images]
+            )
+            same = previous_images == current_images
+            comparisons.append({'slide': n,
+                                'image_bytes_and_placement_same': bytes_and_placement_same,
+                                'image_bytes_placement_and_crop_same': same})
             failed |= not same
         report['preserved_media_comparison'] = comparisons
     data = json.dumps(report, ensure_ascii=False, indent=2)

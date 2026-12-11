@@ -26,7 +26,9 @@ Gunakan bahasa sederhana, 1–3 pertanyaan per tahap, dan 2–4 jawaban yang mud
 
 Pada pemilihan warna, **tampilkan ketujuh pilihan sekaligus melalui gambar**, kemudian terima jawaban kode A–G atau deskripsi bebas; jangan menyembunyikan pilihan agar cocok dengan batas jumlah tombol alat pertanyaan.
 
-Jawaban yang jelas menjadi keputusan. Jangan bertanya lagi setelah disetujui, jangan menganggap diam sebagai persetujuan, dan jangan mengambil keputusan yang masih wajib menunggu jawaban. Pemeriksaan bahan yang tidak bergantung pada jawaban boleh berjalan.
+Simpan jawaban dalam brief yang sama. Periksa pesan dan bahan sebelum bertanya; gabungkan pertanyaan yang belum terjawab dalam kelompok 1–3, tanpa menunggu putaran terpisah untuk tiap subjudul di bawah. Ini panduan topik, bukan tujuh gerbang persetujuan. Dalam pendampingan bertahap, checkpoint persetujuan adalah **ringkasan brief** dan **contoh desain**; tinjauan PDF merupakan pilihan pengguna. Tetap beri pilihan terperinci kepada pengguna awam dan terima revisi pada setiap tahap.
+
+Jawaban yang jelas menjadi keputusan. Jangan bertanya lagi setelah disetujui, jangan menganggap diam sebagai persetujuan, dan jangan mengambil keputusan yang masih wajib menunggu jawaban. Pemeriksaan bahan yang tidak bergantung pada jawaban boleh berjalan. Arahan langsung menyelesaikan/menyerahkan keputusan berlaku sesuai ruang lingkupnya.
 
 ## Urutan pendampingan
 
@@ -80,7 +82,7 @@ Tanyakan “Sudah sesuai untuk dibuatkan contoh, atau ada yang ingin diubah?” 
 
 ### 6. Contoh desain sebelum seluruh deck
 
-Tampilkan **satu sampul dan satu slide isi** yang mewakili materi dalam kombinasi pilihan. Teks yang terlihat harus cukup untuk menilai ukuran, bukan hanya kata besar pada sampul.
+Untuk hasil editable, buat **satu sampul dan satu slide isi sebagai PPTX native**, ekspor dan buka kembali sebelum batch. Periksa keluarga/bobot font sebenarnya, ukuran, baris, efek dan objek yang dapat diedit. Tampilkan render/PDF kandidat itu dan sediakan PPTX contoh bila diperlukan; jangan hanya menampilkan gambar generatif. Pilih slide isi yang cukup padat untuk menguji huruf. Jika aplikasi tujuan belum tersedia, jelaskan apa yang sudah/belum diverifikasi. Untuk revisi kecil, gunakan ulang contoh yang masih valid dan tunjukkan bagian yang berubah.
 
 Minta konfirmasi secara spesifik: warna, ukuran/bentuk huruf, tingkat kemewahan, foto/ilustrasi, dan banyaknya isi. Beri jawaban mudah seperti “lanjut semuanya”, “huruf lebih besar”, “lebih sederhana”, “lebih mewah”, atau revisi bebas. Pilihan singkat tidak harus memuat semua aspek sekaligus; prioritaskan perbedaan yang terlihat pada contoh.
 

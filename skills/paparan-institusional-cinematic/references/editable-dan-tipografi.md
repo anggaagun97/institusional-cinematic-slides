@@ -1,6 +1,8 @@
 # Rekonstruksi dan tipografi
 
-## Pemisahan dan susunan
+## Rekonstruksi khusus sumber raster
+
+Gunakan bagian ini hanya untuk gambar slide utuh atau bagian raster yang perlu direkonstruksi. Untuk paparan baru atau objek native yang masih bisa dipakai, ikuti [jalur produksi](produksi-dan-prompt.md#pilih-jalur-produksi) tanpa clean plate dan cutout yang tidak diperlukan.
 
 1. Simpan sumber dan visual target tanpa menimpa. Tentukan slide yang direkonstruksi dan yang tetap utuh.
 2. Buat background bersama bebas teks dan elemen isi; gunakan master/layout bila didukung.
@@ -12,7 +14,7 @@
 8. Bangun tabel/chart native. Simpan manifest teks, aset dan posisi bila berguna.
 9. Periksa PDF/render, ekspor PPTX dari sumber berlapis yang sama. Jangan meratakan PDF menjadi gambar slide.
 
-## Pelajaran dari kegagalan versi awal
+## Tipografi untuk semua hasil editable
 
 Arial Narrow pada versi awal tidak menyerupai contoh dan renderer dapat menggantinya dengan font lain. Mengecilkan semua ukuran untuk mengatasi overflow membuat perbedaan makin besar. Hindari kedua pola itu.
 
@@ -29,7 +31,7 @@ Arial Narrow pada versi awal tidak menyerupai contoh dan renderer dapat menggant
 
 ## Pemeriksaan aplikasi tujuan
 
-Buka PPTX ekspor di PowerPoint bila tersedia. Periksa judul panjang, paragraf padat, data, foto dan pengecualian. Jika efek berbeda, ekspor PDF dari aplikasi tujuan dan periksa seluruh halaman. Pada proyek contoh, bevel tampil lebih baik di PowerPoint daripada pratinjau awal; PDF akhir berasal dari PowerPoint dan 20 halamannya diperiksa.
+Lakukan pemeriksaan pertama pada **PPTX kandidat contoh sebelum batch**, bukan menunggu seluruh deck selesai. Buka kandidat/hasil ekspor di PowerPoint bila tersedia; cek font yang benar-benar dipakai, judul panjang, paragraf padat, data dan editabilitas. Pada finalisasi, buka kembali hasil ekspor dan jalankan [QC](qc.md). Jika efek berbeda, ekspor PDF dari aplikasi tujuan sebagai bukti tampilan. Pada proyek contoh, bevel tampil lebih baik di PowerPoint daripada pratinjau awal.
 
 Jangan mengaku telah memeriksa PowerPoint jika hanya memakai renderer pengganti.
 

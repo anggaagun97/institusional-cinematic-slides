@@ -12,13 +12,34 @@ Contoh ketika sumber/warna sudah jelas:
 
 > Saya akan meredesain paparan ini dengan kombinasi warna yang Anda pilih, mempertahankan isi dan sumbernya. Saya mulai dengan inventaris slide, lalu membuat contoh sampul dan satu slide isi untuk Anda nilai sebelum seluruh paparan disusun.
 
-## Batch
+## Pilih jalur produksi
 
-Simpan brief: mode, sumber, warna, keluaran, jumlah slide, pengecualian, font, identitas dan keputusan pengguna. Catat per slide: pesan, teks persis, layout, adegan, sumber data, aset dan status QC.
+Inventaris teks, data, catatan dan pengecualian sekali di awal. Simpan satu brief/manifest sederhana: keputusan pengguna, sumber, ukuran kanvas, font/warna, serta per slide teks, layout, aset, dependensi dan status QC. Pakai catatan ini kembali selama revisi; format bebas, tanpa framework baru.
 
-Dalam pendampingan bertahap, minta konfirmasi ringkasan brief dan contoh sampul + slide isi sebelum produksi penuh. Batch kecil, misalnya 3–5 slide, membantu kontinuitas; setelah contoh disetujui jangan meminta izin berulang untuk keputusan yang sama. Jika pengguna meminta menyelesaikan semua atau menyerahkan keputusan, ikuti arahan itu.
+| Kondisi sumber/hasil | Jalur yang digunakan |
+|---|---|
+| Paparan baru dengan hasil editable | Buat background, hero/foto, ikon dan ornamen terpisah; rakit teks, panel geometris, tabel dan chart native sejak awal. Render komposit menjadi bukti visual. Tidak perlu membuat slide utuh berteks lalu menghapus teks dan melakukan cutout. |
+| Redesain PPTX yang masih mempunyai objek native | Pertahankan teks, data dan objek yang dapat digunakan; ubah gaya/layout dan ganti visual yang perlu. Rekonstruksi raster hanya untuk bagian yang memang berupa gambar utuh. |
+| Gambar/PDF raster yang tampilannya sudah disetujui | Gunakan [rekonstruksi raster](editable-dan-tipografi.md#rekonstruksi-khusus-sumber-raster): clean plate, pemisahan aset, pengetikan ulang dan pencocokan terhadap visual. |
+| Pengguna secara khusus meminta slide utuh hasil image generation | Ikuti permintaan sebagai bukti visual. Jika hasil akhir juga editable, jelaskan bahwa diperlukan rekonstruksi dan kecocokan font diuji pada contoh; jangan mengklaim slide raster sebagai teks editable. |
 
-Untuk jalur image generation per slide yang dipilih pengguna, simpan visual sebagai target penampilan. Jika editable diketahui sejak awal, utamakan generasi aset tanpa teks lalu rakit teks native; gunakan render komposit sebagai bukti desain. Jangan merekonstruksi raster jika objek native yang sesuai sudah ada.
+Sebelum produksi penuh hasil editable, ekspor contoh sampul dan satu slide isi sebagai **PPTX kandidat**, buka kembali, periksa font sebenarnya, ukuran, baris, efek dan objek editable. Tampilkan render/PDF dari kandidat tersebut sesuai [checkpoint contoh](pilihan-warna-dan-pendampingan.md#6-contoh-desain-sebelum-seluruh-deck). Gambar AI saja bukan validasi native. Bila alat tidak dapat membuat/memeriksa PPTX, jelaskan keterbatasannya sebelum batch; jangan mengaku tahap native sudah lolos. Untuk revisi kecil atas contoh native yang masih valid, cukup uji bagian/peran yang berubah.
+
+Produksi batch kecil, misalnya 3–5 slide, membantu kontinuitas. Aset yang independen boleh dikerjakan paralel jika alat mendukung dan gaya sudah ditetapkan. Jangan paralelkan perubahan pada dokumen yang sama atau pekerjaan yang membutuhkan hasil langkah sebelumnya. Generasi ulang hanya untuk visual yang belum cocok.
+
+## Revisi tanpa mengulang pekerjaan yang sudah benar
+
+Gunakan ulang aset dan pemeriksaan yang masih valid dalam proyek yang sama. Jangan membuat ulang katalog, foto, background atau layout yang sudah disetujui hanya karena merevisi teks. Hasil lama boleh digunakan hanya bila input, gaya dan alat render yang memengaruhinya tetap sama.
+
+| Perubahan | Yang dibangun/diperiksa ulang |
+|---|---|
+| Teks lokal atau satu foto | Slide tersebut; tambahan slide yang bergantung pada isinya. Foto lain dan background tetap dipakai. |
+| Angka/data | Tabel/chart, label, ringkasan dan total yang bergantung pada angka tersebut. |
+| Font, ukuran bersama atau efek teks global | Semua slide/peran teks terdampak, termasuk tabel/chart dan contoh native. |
+| Palet, logo bersama atau master | Semua slide yang memakai unsur tersebut; aset lama tidak dibawa jika warnanya tidak sesuai. |
+| Ukuran kanvas, aplikasi atau renderer | Semua slide, karena posisi, pemenggalan baris dan efek dapat berubah. |
+
+Periksa visual seluruh slide pada QC pertama. Pada revisi berikutnya, render ulang semua yang terdampak; hasil visual sebelumnya untuk slide lain tetap sah hanya jika sumber dan dependensinya tidak berubah. Pada setiap finalisasi, jalankan pemeriksaan paket/jumlah slide, kelengkapan isi, status seluruh slide dan pengecualian. Jika cakupan dampak tidak jelas, periksa seluruh deck kembali. Jangan memakai cache sebagai alasan melewati QC atau perubahan global.
 
 ## Prompt visual master
 

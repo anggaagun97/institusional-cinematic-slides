@@ -8,7 +8,7 @@ Bandingkan teks sumber dan hasil dengan normalisasi yang tidak menghapus makna. 
 
 ## Visual seluruh slide
 
-Buka seluruh halaman pada ukuran yang cukup terbaca, tidak hanya sampul/contact sheet kecil. Periksa:
+Buka seluruh halaman pada QC pertama pada ukuran yang cukup terbaca, tidak hanya sampul/contact sheet kecil. Untuk revisi, gunakan [aturan dampak perubahan](produksi-dan-prompt.md#revisi-tanpa-mengulang-pekerjaan-yang-sudah-benar); render ulang semua slide terdampak dan pastikan pemeriksaan slide lain masih valid. Periksa:
 
 - Keluarga/bobot font, tinggi judul, lebar baris, posisi, warna dan font pengganti.
 - Overflow, benturan judul/subtitle, teks menyentuh bingkai, baris terpotong dan teks lama tersisa.
@@ -18,9 +18,9 @@ Buka seluruh halaman pada ukuran yang cukup terbaca, tidak hanya sampul/contact 
 
 ## Teknis
 
-Jalankan validator presentasi lingkungan bila tersedia, lalu buka kembali PPTX. Verifikasi jumlah slide, teks/data native, font dan pengecualian. Hash media pada slide raster yang dikecualikan membantu membuktikan aset tetap sama; periksa juga ukuran/posisi tampilannya.
+Sebelum batch, contoh native harus lolos pemeriksaan font/editabilitas. Pada setiap finalisasi, jalankan validator presentasi lingkungan bila tersedia, buka kembali PPTX, dan verifikasi jumlah slide, teks/data native, font serta pengecualian. Hash, posisi dan crop media membantu memeriksa aset yang dipertahankan; pemeriksaan itu belum mencakup semua efek, master atau isi slide.
 
-`scripts/audit_pptx.py` mencatat font, ukuran, jumlah teks/gambar dan media per slide. `--compare` bersama `--preserve` memeriksa media pada slide pengecualian. Ini bukan bukti mutu visual, akurasi isi atau keberhasilan rendering PowerPoint.
+`scripts/audit_pptx.py` mencatat font, ukuran, jumlah teks/gambar serta media. `--compare` bersama `--preserve` memeriksa bytes, posisi dan crop gambar pada slide pengecualian. `image_bytes_placement_and_crop_same` harus benar; perubahan crop membuat exit code 1. Hash dihitung sekali per media dalam setiap berkas, bukan sekali per kemunculan. Efek gambar, transform induk grup, master, akurasi isi, font turunan dan render aplikasi tetap memerlukan pemeriksaan terpisah.
 
 ```text
 python scripts/audit_pptx.py hasil.pptx --output pemeriksaan.json
@@ -28,6 +28,8 @@ python scripts/audit_pptx.py hasil.pptx --compare sumber.pptx --preserve 18-20 -
 ```
 
 Nomor 18–20 hanya contoh; gunakan daftar pengguna.
+
+Uji regresi skrip memakai standard library: `python -m unittest discover -s tests -v` dari folder skill. Tidak memerlukan dependensi tambahan.
 
 ## Penyerahan
 
