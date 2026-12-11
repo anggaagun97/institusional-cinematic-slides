@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paparan Institusional Cinematic"
+  short_description: "Paparan mewah, tujuh palet, panduan pilihan dan PPTX"
+  default_prompt: "Gunakan $paparan-institusional-cinematic untuk paparan ini. Tampilkan katalog tujuh warna dan pandu saya memilih gaya, isi, visual serta keluaran sebelum membuat contoh desain."

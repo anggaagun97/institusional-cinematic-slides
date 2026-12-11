@@ -1,0 +1,58 @@
+{
+  "method": "Built-in image generation; seven distinct generation calls, composed intact into one catalogue image",
+  "date": "2026-12-11",
+  "catalog": "assets/katalog-7-palet.jpg",
+  "common_prompt": "Use case: productivity-visual. Generate ONE complete premium cinematic institutional PRESENTATION SLIDE, widescreen 16:9. This is variant {id} of a seven-palette catalogue. COLOR PALETTE STRICTLY: {desc}. Main backdrop color {bg}; content panel field {panel}. No colors from other palettes except natural photo skin tones and restrained neutral text. This is a finished visual example of palette application, not a palette swatch, not a collage, not a poster.\nConsistent layout: upper-left a large elegant wide bold sans-serif metallic 3D title on TWO lines exactly \"PAPARAN\" then \"STRATEGIS\". Below it a small subtitle exactly \"Arah kebijakan dan pelayanan\". A thin metallic gold vertical rule by title. Right 42 percent of slide: cinematic editorial photograph of fictional Indonesian male and female public-service officials in elegant charcoal formal jackets conversing politely with two citizens in a modern public service lobby; dignified natural human scene, no logos, no uniform badges, no lettering on clothes. Left-bottom two beautifully sculpted clipped-corner information panels, labelled exactly \"ARAH KEBIJAKAN\" and \"LANGKAH UTAMA\", with a small simple geometric icon each and two subtle thin short text-like rules only; NO extra body words. Luxury metallic gold bevel edges, subtle satin fabric folds on lower edge matching palette (not automatically red-white), refined directional light, tasteful dimensional relief, polished editorial design. Keep safe margins and all text legible. For light palettes keep bright light panels, navy or charcoal body text, champagne gold title with sufficient dark outline for contrast; for dark palettes silver first title line and gold second line, white body. No royal coat of arms, no fake official insignia, no watermark, no HEX codes, no palette labels, no slide numbers. Keep a clean rectangular slide with NO outside border or surrounding desktop. High detail, photorealistic scene and premium cinematic presentation design, clear observable difference from every other palette.",
+  "variants": [
+    {
+      "id": "A",
+      "name": "Hitam–Gold",
+      "desc": "charcoal black and warm metallic gold",
+      "bg": "#101114",
+      "panel": "#1B1C20"
+    },
+    {
+      "id": "B",
+      "name": "Navy–Gold",
+      "desc": "deep midnight navy and rich metallic gold",
+      "bg": "#07182D",
+      "panel": "#102943"
+    },
+    {
+      "id": "C",
+      "name": "Merah Burgundy–Gold",
+      "desc": "deep burgundy red and metallic gold, elegant dark wine rather than neon red",
+      "bg": "#4B1022",
+      "panel": "#691A2D"
+    },
+    {
+      "id": "D",
+      "name": "Merah–Putih–Gold",
+      "desc": "Indonesian ceremonial red, crisp white, and restrained metallic gold; WHITE content panels clearly dominant within RED background borders, dark charcoal body text on white",
+      "bg": "#9B1726",
+      "panel": "#FFFFFF"
+    },
+    {
+      "id": "E",
+      "name": "Navy–Putih/Silver–Gold",
+      "desc": "midnight navy header and outer canvas, large WHITE and pale SILVER content fields, thin gold trims, dark navy body text on white; clearly lighter than the Navy Gold variant",
+      "bg": "#091D36",
+      "panel": "#EDF2F7"
+    },
+    {
+      "id": "F",
+      "name": "Emerald–Gold",
+      "desc": "deep emerald forest green and champagne metallic gold",
+      "bg": "#063D32",
+      "panel": "#0D5143"
+    },
+    {
+      "id": "G",
+      "name": "Ivory–Champagne Gold",
+      "desc": "ivory white and pale cream dominant background, champagne gold thin metallic frames, dark warm charcoal text, airy bright premium editorial style",
+      "bg": "#F4F0E7",
+      "panel": "#FFFFFF"
+    }
+  ],
+  "note": "Substitute {id}, {desc}, {bg}, {panel} from the variant. Individual examples are visual palette studies; they do not prescribe a fixed layout or contain official identities."
+}

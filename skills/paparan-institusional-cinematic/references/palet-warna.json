@@ -1,0 +1,100 @@
+[
+  {
+    "id": "A",
+    "nama": "Hitam–Gold",
+    "kesan": "Tegas, eksklusif, berwibawa",
+    "warna": [
+      "#101114",
+      "#1B1C20",
+      "#C8A45D",
+      "#F4F2ED"
+    ],
+    "status": "acuan teknis, bukan warna resmi institusi",
+    "background_role": "gelap",
+    "catalog_asset": "assets/katalog-7-palet.jpg"
+  },
+  {
+    "id": "B",
+    "nama": "Navy–Gold",
+    "kesan": "Formal, profesional, terpercaya",
+    "warna": [
+      "#07182D",
+      "#102943",
+      "#C99B48",
+      "#F3F6FA"
+    ],
+    "status": "acuan teknis, bukan warna resmi institusi",
+    "background_role": "gelap",
+    "catalog_asset": "assets/katalog-7-palet.jpg"
+  },
+  {
+    "id": "C",
+    "nama": "Merah Burgundy–Gold",
+    "kesan": "Megah, hangat, seremonial",
+    "warna": [
+      "#4B1022",
+      "#691A2D",
+      "#D2AC61",
+      "#F8F0E6"
+    ],
+    "status": "acuan teknis, bukan warna resmi institusi",
+    "background_role": "gelap",
+    "catalog_asset": "assets/katalog-7-palet.jpg"
+  },
+  {
+    "id": "D",
+    "nama": "Merah–Putih–Gold",
+    "kesan": "Nasional, tegas, terang",
+    "warna": [
+      "#9B1726",
+      "#FFFFFF",
+      "#C9A45A",
+      "#222832"
+    ],
+    "status": "acuan teknis, bukan warna resmi institusi",
+    "background_role": "gelap dengan panel terang",
+    "catalog_asset": "assets/katalog-7-palet.jpg"
+  },
+  {
+    "id": "E",
+    "nama": "Navy–Putih/Silver–Gold",
+    "kesan": "Bersih, resmi, modern",
+    "warna": [
+      "#091D36",
+      "#EDF2F7",
+      "#B6C3D2",
+      "#C9A45A"
+    ],
+    "status": "acuan teknis, bukan warna resmi institusi",
+    "background_role": "gelap dengan panel terang",
+    "catalog_asset": "assets/katalog-7-palet.jpg"
+  },
+  {
+    "id": "F",
+    "nama": "Emerald–Gold",
+    "kesan": "Tenang, berkelas, segar",
+    "warna": [
+      "#063D32",
+      "#0D5143",
+      "#D1B06B",
+      "#F4F3EB"
+    ],
+    "status": "acuan teknis, bukan warna resmi institusi",
+    "background_role": "gelap",
+    "catalog_asset": "assets/katalog-7-palet.jpg"
+  },
+  {
+    "id": "G",
+    "nama": "Ivory–Champagne Gold",
+    "kesan": "Terang, lembut, elegan",
+    "warna": [
+      "#F4F0E7",
+      "#FFFFFF",
+      "#C6AD7C",
+      "#292723"
+    ],
+    "status": "acuan teknis, bukan warna resmi institusi",
+    "background_role": "terang",
+    "catalog_asset": "assets/katalog-7-palet.jpg"
+  }
+]
